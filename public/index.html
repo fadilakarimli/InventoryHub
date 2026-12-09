@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InventoryHub · Product inventory</title><link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<header><div class="brand"><span aria-hidden="true">▦</span> InventoryHub</div></header>
+<main><section class="heading"><div><h1>Product inventory</h1><p>Manage your catalog and stock levels.</p></div>
+<button id="add">+ Add product</button></section>
+<section class="panel" aria-label="Product catalog"><div class="toolbar"><label>Search inventory
+<input type="search" id="search" placeholder="Product name or SKU"></label></div>
+<p id="notice" role="status"></p>
+<div class="scroll"><table><thead><tr><th>Product name</th><th>SKU</th><th>Quantity</th><th>Stock status</th><th>Actions</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+<footer><span id="summary" aria-live="polite"></span><div><button id="prev" class="secondary">Previous</button> <button id="next" class="secondary">Next</button></div></footer>
+</section></main>
+<dialog id="editor" aria-labelledby="title"><form id="form"><h2 id="title">Add product</h2>
+<label>Product name<input id="name" required maxlength="80"></label>
+<label>SKU<input id="sku" required maxlength="24" pattern="[a-zA-Z0-9\-]+" title="Letters, numbers and hyphens"></label>
+<label>Quantity<input id="qty" type="number" required min="0" max="999999" step="1"></label>
+<p id="problem" role="alert"></p><div class="actions"><button type="button" id="cancel" class="secondary">Cancel</button><button id="save">Save product</button></div>
+</form></dialog></body></html>

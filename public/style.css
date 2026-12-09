@@ -1,0 +1,40 @@
+* { box-sizing:border-box }
+:root { color-scheme:light; font:16px/1.5 system-ui,sans-serif; color:#182e32; background:#f4f6f4 }
+body { margin:0 }
+header { background:#163d3c; color:#fff; padding:19px max(6vw,24px) }
+.brand { font-size:21px; font-weight:750; letter-spacing:-.6px }
+.brand span { color:#abe0bd; margin-right:7px }
+main { max-width:1150px; margin:60px auto; padding:0 24px }
+.heading,footer,.actions { display:flex; align-items:center; justify-content:space-between; gap:16px }
+h1 { font-size:clamp(30px,4vw,48px); margin:0; line-height:1.1; letter-spacing:-.05em }
+.heading p { margin:10px 0 0; color:#566665 }
+.panel,dialog { background:white; border:1px solid #d5dfdb; border-radius:14px; overflow:hidden }
+.panel { margin-top:30px }
+.toolbar,footer { padding:18px 24px }
+.toolbar input { width:min(100%,320px) }
+label { display:grid; gap:5px; font-size:14px; font-weight:650 }
+input,button { font:inherit; border-radius:7px; padding:9px 13px }
+input { border:1px solid #aebdb8; color:inherit; font-weight:400 }
+button { background:#176057; color:white; border:1px solid transparent; cursor:pointer; font-weight:650 }
+button:disabled { opacity:.45; cursor:default }
+button:focus-visible,input:focus-visible { outline:3px solid #cc821a; outline-offset:2px }
+.secondary,.row-action { background:white; color:#234c49; border-color:#bdcdc8 }
+.row-action { padding:4px 9px; margin:2px; font-size:13px }
+.scroll { overflow-x:auto }
+table { width:100%; border-collapse:collapse; text-align:left; white-space:nowrap }
+th,td { padding:14px 18px; border-bottom:1px solid #e0e7e3 }
+th { background:#edf3ef; font-size:13px }
+td:first-child { font-weight:650 }
+.badge { display:inline-block; padding:3px 9px; border-radius:20px; background:#e4f1e6; color:#285936; font-size:13px }
+.low { background:#fff0cf; color:#754900 }
+.empty { background:#fbe5e2; color:#802f28 }
+footer { color:#586863; font-size:14px }
+dialog { width:min(420px,94vw); padding:26px }
+dialog::backdrop { background:#142c3299 }
+dialog label { margin:14px 0 }
+dialog h2 { margin:0 }
+.actions { justify-content:flex-end }
+#notice:not(:empty) { padding:0 24px }
+#notice:empty,#problem:empty { display:none }
+#problem { color:#85271b }
+@media(max-width:600px) { main { margin:32px auto; padding:0 14px } .heading { align-items:start; flex-direction:column } footer { flex-wrap:wrap } }
